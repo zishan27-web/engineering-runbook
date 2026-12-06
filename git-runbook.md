@@ -55,8 +55,12 @@ def load(id)
 - A **branch** is just a movable pointer to a commit hash. Deleting a branch doesn't immediately delete the commits.
 - **HEAD** is a pointer to your current branch (or directly to a commit if in "detached HEAD" state).
 - If work was **committed**, Git keeps it for ~30 days even after a hard reset. `git reflog` can almost always recover it.
+- If commit is made then whichever branch you are on that brranch will be updated
+- Commits are immuatable branches are mutable since they are references.
+- if a node or commut is not rechable from a from any reference then git will automatically garbage collect it
 
 ---
+
 
 ## 2. Top 10 Startup Scenarios
 
@@ -66,3 +70,7 @@ def load(id)
   git switch main
   git pull origin main
   git switch -c feat/short-description
+
+### 2. When to use branches - The workflow may be 
+- Lets say we ahve a code base and we keep the main core code in the main branch of the github abd we want to add soem feature then we can create some feature branches and make changes inn those feature branches and then merge them back into main
+- Another workflow can be as, lets say we are maintaining a website and we have the prodution version of code or the live version of the code in the which can be on main brannch and we can have a staging branch which have the staging version whihc is used for testing or something we might also have a bunch of feature branches and bug fix branches for other stuff thats in development and may be we merge those things into the staging first, test them out and stging looks like its in god shape we might merge that into main 
